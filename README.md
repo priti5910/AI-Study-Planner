@@ -5,7 +5,16 @@ study plan. Built as a fresher data analytics project.
 
 **Tools:** Python, MySQL, pandas, Plotly, Streamlit, Gemini API
 
-![App screenshot](screenshot.png)
+## Screenshots
+
+### Dashboard
+![Dashboard](app%20screenshot1.png)
+
+### Weak topics and subject filter
+![Weak topics and subject filter](app%20screenshot%202.png)
+
+### Weekly plan and new score form
+![Weekly plan and new score form](app%20screenshot3.png)
 
 ## What it does
 - Stores test scores in a **MySQL** database
